@@ -1,53 +1,331 @@
-Hi 👋 My name is Tristán
-=====================
+# Hi 👋 My name is Tristán
 
-* 🌍  I'm based in Nederland
-* ✉️  You can contact me at [tristan.nouwens@student.gildeopleidingen.nl](mailto:tristan.nouwens@student.gildeopleidingen.nl)
-* 🧠  I'm learning Software Development at ROC Gildeopleidingen
-<!--- * 🖥️  See my portfolio at [my website](http://mrdeurmat.dev/) --->
-<!--- * 🤝  I'm open to collaborating on FiveM Projects --->
+- 🌍 I'm based in Nederland
+- ✉️ You can contact me at [tristan.nouwens@student.gildeopleidingen.nl](mailto:tristan.nouwens@student.gildeopleidingen.nl)
+- 🧠 I'm learning Software Development at [ROC Gilde Opleidingen](https://www.gildeopleidingen.nl/)
+- 💼 I'm working at [We Enable](https://we-enable.nl/) as Junior Software Developer
 
-### Skills
+### Languages
 
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
-<a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="NextJs" /></a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a>
-<a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" /></a>
-<a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a>
-<a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a>
-<a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a>
-      <!---
-<a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" width="36" height="36" alt="Supabase" /></a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a>
-<a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a>
-<a href="adobe.com/uk/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/illustrator-colored.svg" width="36" height="36" alt="Illustrator" /></a>
-<a href="https://www.adobe.com/uk/products/aftereffects.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aftereffects-colored.svg" width="36" height="36" alt="After Effects" /></a>
-<a href="https://www.adobe.com/uk/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored.svg" width="36" height="36" alt="Premiere Pro" /></a>
-<a href="https://www.adobe.com/uk/products/xd.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/xd-colored.svg" width="36" height="36" alt="XD" /></a>
-      --->
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
+<p align="left" style="display: flex; gap: 8px;">
+  <a 
+    href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"
+    rel="noreferrer"
+  >
+    <img 
+      src="assets/javascript.svg"
+      width="36"
+      height="36"
+      alt="JavaScript"
+    />
+  </a>
+  <a 
+    href="https://www.typescriptlang.org/"
+    target="_blank" rel="noreferrer"
+  >
+    <img 
+      src="assets/typescript.svg"
+      width="36"
+      height="36"
+      alt="TypeScript"
+    />
+  </a>
+  <a 
+    href="https://reactjs.org/" 
+    target="_blank" 
+    rel="noreferrer"
+  >
+    <img 
+      src="assets/react.svg" 
+      width="36"
+      height="36"
+      alt="React" 
+    />
+  </a>
+  <a 
+    href="https://www.php.net/docs" 
+    target="_blank" 
+    rel="noreferrer"
+  >
+    <img 
+      src="assets/php.svg" 
+      width="36"
+      height="36"
+      alt="PHP" 
+    />
+  </a>
+  <a
+    href="https://www.lua.org/docs.html"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src="assets/lua.svg"
+      width="36"
+      height="36"
+      alt="LUA"
+    />
+  </a>
 </p>
 
-### Socials
+### Frameworks
 
-<p align="left"> 
-   <!---
-<a href="https://www.behance.com/danielcranney" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/behance.svg" width="32" height="32" /></a> 
-  --->
-<a href="https://www.github.com/Tristan-23" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> 
-     <!---
-<a href="https://danielcranney.hashnode.dev" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/hashnode.svg" width="32" height="32" /></a> 
-    --->
-<a href="https://www.linkedin.com/in/tristán-nouwens-25979829b/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> 
-   <!---
-<a href="https://www.twitter.com/danielcranney" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /></a>
-   --->
+<p align="left" style="display: flex; gap: 8px;">
+  <a 
+    href="https://nextjs.org/docs" 
+    target="_blank" 
+    rel="noreferrer"
+  >
+    <img 
+      src="assets/nextjs.svg" 
+      width="36" 
+      height="36" 
+      alt="Next.js" 
+    />
+  </a>
+  <a 
+    href="https://symfony.com/doc" 
+    target="_blank" 
+    rel="noreferrer"
+  >
+    <img 
+      src="assets/symfony.svg" 
+      width="36" 
+      height="36" 
+      alt="Symfony" 
+    />
+  </a>
+  <a
+    href="https://expressjs.com/"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src="assets/express.svg"
+      width="36"
+      height="36"
+      alt="Express"
+    />
+  </a>
+  <a
+    href="https://laravel.com/docs"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src="assets/laravel.svg"
+      width="36"
+      height="36"
+      alt="Laravel"
+    />
+  </a>
+</p>
+
+### Databases
+
+<p align="left" style="display: flex; gap: 8px;">
+  <a
+    href="https://www.postgresql.org/docs/"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src="assets/postgresql.svg"
+      width="36"
+      height="36"
+      alt="PostgreSQL"
+    />
+  </a>
+  <a
+    href="https://www.mysql.com/"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src="assets/mysql.svg"
+      width="36"
+      height="36"
+      alt="MySQL"
+    />
+  </a>
+  <a
+    href="https://redis.io/docs/"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src="assets/redis.svg"
+      width="36"
+      height="36"
+      alt="Redis"
+    />
+  </a>
+  <a
+    href="https://www.sqlite.org/docs.html"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src="assets/sqlite.svg"
+      width="36"
+      height="36"
+      alt="SQLite"
+    />
+  </a>
+</p>
+
+### Tools
+
+<p align="left" style="display: flex; gap: 8px;">
+ <a 
+    href="https://www.jetbrains.com/idea/" 
+    target="_blank" 
+    rel="noreferrer"
+  >
+    <img 
+      src="assets/intellij.svg" 
+      width="36" 
+      height="36" 
+      alt="Figma" 
+    />
+  </a>
+  <a 
+    href="https://www.figma.com/" 
+    target="_blank" 
+    rel="noreferrer"
+  >
+    <img 
+      src="assets/figma.svg" 
+      width="36" 
+      height="36" 
+      alt="Figma" 
+    />
+  </a>
+  <a 
+    href="https://www.docker.com/" 
+    target="_blank" 
+    rel="noreferrer"
+  >
+    <img 
+      src="assets/docker.svg" 
+      width="36" 
+      height="36" 
+      alt="Docker" 
+    />
+  </a>
+  <a 
+    href="https://git-scm.com/docs" 
+    target="_blank" 
+    rel="noreferrer"
+  >
+    <img 
+      src="assets/git.svg" 
+      width="36" 
+      height="36" 
+      alt="GIT" 
+    />
+  </a>
+  <a
+    href="https://nodejs.org/"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src="assets/nodejs.svg"
+      width="36"
+      height="36"
+      alt="NodeJS"
+    />
+  </a>
+  <a
+    href="https://code.visualstudio.com/"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src="assets/vscode.svg"
+      width="36"
+      height="36"
+      alt="VS Code"
+    />
+  </a>
+  <a
+    href="https://www.postman.com/"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src="assets/postman.svg"
+      width="36"
+      height="36"
+      alt="Postman"
+    />
+  </a>
+  <a
+    href="https://playwright.dev/"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src="assets/playwright.svg"
+      width="36"
+      height="36"
+      alt="Playwright"
+    />
+  </a>
+  <a
+    href="https://nginx.org/en/docs/"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src="assets/nginx.svg"
+      width="36"
+      height="36"
+      alt="Nginx"
+    />
+  </a>
+  <a
+    href="https://www.linux.org/"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src="assets/linux.svg"
+      width="36"
+      height="36"
+      alt="Linux"
+    />
+  </a>
+</p>
+
+### Contact
+
+<p align="left" style="display: flex; gap: 8px;"> 
+  <a 
+    href="https://www.github.com/Tristan-23" 
+    target="_blank" 
+    rel="noreferrer"
+  >
+    <img 
+      src="assets/github.svg" 
+      width="32" 
+      height="32" 
+      alt="Tristán-23"
+    />
+  </a> 
+  <a
+    href="https://www.linkedin.com/in/tristán-nouwens-25979829b/" 
+    target="_blank" 
+    rel="noreferrer"
+    alt="tristán-nouwens-25979829b"
+  >
+    <img 
+      src="assets/linkedin.svg" 
+      width="32" 
+      height="32"
+    />
+  </a> 
 </p>
 
 ### My GitHub Stats
@@ -60,13 +338,3 @@ Hi 👋 My name is Tristán
 <a href="http://www.github.com/Tristan-23">
   <img src="https://github-readme-stats.vercel.app/api?username=Tristan-23&show_icons=true&hide=&count_private=true&title_color=6366f1&text_color=ffffff&icon_color=6366f1&bg_color=1c1917&hide_border=true&show_icons=true" alt="Tristan-23's GitHub stats" />
 </a>
-
-<a href="http://www.github.com/Tristan-23">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tristan-23&stroke=ffffff&background=1c1917&ring=6366f1&fire=6366f1&currStreakNum=ffffff&currStreakLabel=6366f1&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" />
-</a>
-
- <!---
-### Support Me
-
-<a href="https://www.buymeacoffee.com/danielcranney"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200" /></a>
- --->
