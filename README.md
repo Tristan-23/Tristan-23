@@ -7,7 +7,7 @@
 
 ### Languages
 
-<p align="left" style="display: flex; gap: 8px;">
+<p align="left">
   <a 
     href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"
     rel="noreferrer"
