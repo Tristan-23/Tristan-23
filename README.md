@@ -7,10 +7,11 @@
 
 ### Languages
 
-<p align="left">
-  <a 
+<p align="left" style="display: flex; gap: 8px;">
+  <a
     href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img 
       src="assets/javascript.svg"
@@ -19,9 +20,10 @@
       alt="JavaScript"
     />
   </a>
-  <a 
+  <a
     href="https://www.typescriptlang.org/"
     target="_blank" rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img 
       src="assets/typescript.svg"
@@ -30,10 +32,11 @@
       alt="TypeScript"
     />
   </a>
-  <a 
-    href="https://reactjs.org/" 
-    target="_blank" 
+  <a
+    href="https://reactjs.org/"
+    target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img 
       src="assets/react.svg" 
@@ -42,10 +45,11 @@
       alt="React" 
     />
   </a>
-  <a 
-    href="https://www.php.net/docs" 
-    target="_blank" 
+  <a
+    href="https://www.php.net/docs"
+    target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img 
       src="assets/php.svg" 
@@ -58,6 +62,7 @@
     href="https://www.lua.org/docs.html"
     target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img
       src="assets/lua.svg"
@@ -71,10 +76,11 @@
 ### Frameworks
 
 <p align="left" style="display: flex; gap: 8px;">
-  <a 
-    href="https://nextjs.org/docs" 
-    target="_blank" 
+  <a
+    href="https://nextjs.org/docs"
+    target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img 
       src="assets/nextjs.svg" 
@@ -83,10 +89,11 @@
       alt="Next.js" 
     />
   </a>
-  <a 
-    href="https://symfony.com/doc" 
-    target="_blank" 
+  <a
+    href="https://symfony.com/doc"
+    target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img 
       src="assets/symfony.svg" 
@@ -99,6 +106,7 @@
     href="https://expressjs.com/"
     target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img
       src="assets/express.svg"
@@ -111,6 +119,7 @@
     href="https://laravel.com/docs"
     target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img
       src="assets/laravel.svg"
@@ -128,6 +137,7 @@
     href="https://www.postgresql.org/docs/"
     target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img
       src="assets/postgresql.svg"
@@ -140,6 +150,7 @@
     href="https://www.mysql.com/"
     target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img
       src="assets/mysql.svg"
@@ -152,6 +163,7 @@
     href="https://redis.io/docs/"
     target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img
       src="assets/redis.svg"
@@ -164,6 +176,7 @@
     href="https://www.sqlite.org/docs.html"
     target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img
       src="assets/sqlite.svg"
@@ -177,10 +190,11 @@
 ### Tools
 
 <p align="left" style="display: flex; gap: 8px;">
- <a 
-    href="https://www.jetbrains.com/idea/" 
-    target="_blank" 
+ <a
+    href="https://www.jetbrains.com/idea/"
+    target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img 
       src="assets/intellij.svg" 
@@ -189,10 +203,11 @@
       alt="Figma" 
     />
   </a>
-  <a 
-    href="https://www.figma.com/" 
-    target="_blank" 
+  <a
+    href="https://www.figma.com/"
+    target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img 
       src="assets/figma.svg" 
@@ -201,10 +216,11 @@
       alt="Figma" 
     />
   </a>
-  <a 
-    href="https://www.docker.com/" 
-    target="_blank" 
+  <a
+    href="https://www.docker.com/"
+    target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img 
       src="assets/docker.svg" 
@@ -213,10 +229,11 @@
       alt="Docker" 
     />
   </a>
-  <a 
-    href="https://git-scm.com/docs" 
-    target="_blank" 
+  <a
+    href="https://git-scm.com/docs"
+    target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img 
       src="assets/git.svg" 
@@ -229,6 +246,7 @@
     href="https://nodejs.org/"
     target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img
       src="assets/nodejs.svg"
@@ -241,6 +259,7 @@
     href="https://code.visualstudio.com/"
     target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img
       src="assets/vscode.svg"
@@ -253,6 +272,7 @@
     href="https://www.postman.com/"
     target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img
       src="assets/postman.svg"
@@ -265,6 +285,7 @@
     href="https://playwright.dev/"
     target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img
       src="assets/playwright.svg"
@@ -277,6 +298,7 @@
     href="https://nginx.org/en/docs/"
     target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img
       src="assets/nginx.svg"
@@ -289,6 +311,7 @@
     href="https://www.linux.org/"
     target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img
       src="assets/linux.svg"
@@ -302,10 +325,11 @@
 ### Contact
 
 <p align="left" style="display: flex; gap: 8px;"> 
-  <a 
-    href="https://www.github.com/Tristan-23" 
-    target="_blank" 
+  <a
+    href="https://www.github.com/Tristan-23"
+    target="_blank"
     rel="noreferrer"
+    style="text-decoration: none; display: inline-block;"
   >
     <img 
       src="assets/github.svg" 
@@ -315,10 +339,11 @@
     />
   </a> 
   <a
-    href="https://www.linkedin.com/in/tristán-nouwens-25979829b/" 
-    target="_blank" 
+    href="https://www.linkedin.com/in/tristán-nouwens-25979829b/"
+    target="_blank"
     rel="noreferrer"
     alt="tristán-nouwens-25979829b"
+    style="text-decoration: none; display: inline-block;"
   >
     <img 
       src="assets/linkedin.svg" 
@@ -330,11 +355,11 @@
 
 ### My GitHub Stats
 
-<a href="https://www.github.com/Tristan-23" target="_blank" rel="noreferrer">
+<a href="https://www.github.com/Tristan-23" target="_blank" rel="noreferrer" style="text-decoration: none; display: inline-block;">
   <img src="https://img.shields.io/github/followers/Tristan-23?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" />
 </a>
 </br>
 
-<a href="http://www.github.com/Tristan-23">
+<a href="http://www.github.com/Tristan-23" style="text-decoration: none; display: inline-block;">
   <img src="https://github-readme-stats.vercel.app/api?username=Tristan-23&show_icons=true&hide=&count_private=true&title_color=6366f1&text_color=ffffff&icon_color=6366f1&bg_color=1c1917&hide_border=true&show_icons=true" alt="Tristan-23's GitHub stats" />
 </a>
