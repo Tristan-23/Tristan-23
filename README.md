@@ -1,6 +1,6 @@
 # Hi 👋 My name is Tristán
 
-- 🌍 I'm based in Nederland
+- 🌍 I'm based in Netherlands
 - ✉️ You can contact me at [tristan.nouwens@student.gildeopleidingen.nl](mailto:tristan.nouwens@student.gildeopleidingen.nl)
 - 🧠 I'm learning Software Development at [ROC Gilde Opleidingen](https://www.gildeopleidingen.nl/)
 - 💼 I'm working at [We Enable](https://we-enable.nl/) as Junior Software Developer
