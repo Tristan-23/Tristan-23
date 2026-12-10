@@ -1,9 +1,8 @@
 # Hi 👋 My name is Tristán
 
 - 🌍 I'm based in Netherlands
-- ✉️ You can contact me at [tristan.nouwens@student.gildeopleidingen.nl](mailto:tristan.nouwens@student.gildeopleidingen.nl)
-- 🧠 I'm learning Software Development at [ROC Gilde Opleidingen](https://www.gildeopleidingen.nl/)
-- 💼 I'm working at [We Enable](https://we-enable.nl/) as Junior Software Developer
+- 🧠 I'm learning at [Fontys University of Applied Sciences](https://www.fontys.nl/en/Home.htm)
+- 💼 I'm working at [We Enable](https://we-enable.nl/) as Software Developer
 
 ### Languages
 
